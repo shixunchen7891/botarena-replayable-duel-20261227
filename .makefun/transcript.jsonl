@@ -1,0 +1,2 @@
+{"role":"user","content":"Build BotArena: a replayable duel arena for autonomous bots (make.fun bounty, free entry)."}
+{"role":"assistant","content":"Built single-file index.html: 5 bots with distinct policies, seeded deterministic engine, replay play/step/scrub/speed, export/import replay JSON with checksum verification by re-simulation, seeded round-robin tournament, and 7 in-page self-tests (?selftest). Added README. No dependencies."}
